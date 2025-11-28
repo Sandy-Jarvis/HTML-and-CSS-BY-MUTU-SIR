@@ -1,0 +1,45 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+.container{
+  height: 200px;
+  width: 200px;
+  box-shadow: 2px 2px 10px goldenrod;
+}
+a{
+  text-decoration: none;
+  color: black;
+}
+.para{
+  text-indent:40px;
+  word-spacing: 4px;
+  font-size: 30px;
+  font-weight: 300;
+  font-family:  'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  text-transform: capitalize;
+  letter-spacing: 8px;
+
+  
+}
+ul{
+  /* list-style: none;  */
+  list-style: square;
+}
+.head{
+  text-align: center;
+  color: lightcoral;
+  text-shadow: 6px 6px 8px black;
+}
+.logo{
+  height: 400px;
+  width: 600px;
+  /* background-color: yellow; */
+  /* background: linear-gradient(to left,red,yellow,blue,gray); */
+  background-image: url(../Dhoni.avif);
+  background-size: contain;
+  /* background-size: cover; */
+  /* background-position: center; */
+  background-repeat: no-repeat;
+}

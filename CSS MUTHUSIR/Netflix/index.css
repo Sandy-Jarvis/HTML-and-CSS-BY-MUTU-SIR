@@ -1,0 +1,104 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+      font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+}
+.main{
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.first{
+  height: 50%;
+  background-color: rgb(195, 11, 11);
+}
+.second{
+  height: 50%;
+  background-color: black;
+  display: flex;
+  color: white;
+}
+.container{
+  display: flex;
+  gap: 250px;
+  padding-left: 120px;
+  padding-top: 60px;
+  color: white;
+  background-color: black;
+  width: 100%;
+  text-decoration: none;
+}
+.lang{
+  height: 36px;
+  width: 140px;
+  background-color: rgb(40, 38, 38);
+  color: white;
+  border-radius: 4px;
+  padding-left: 35px;
+  padding-top: 6px;
+  font-size: 17px;
+}
+ul{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 13px;
+}
+ul>li{
+  list-style: none;
+  text-decoration: underline;
+  font-size: 11px;
+}
+.logo{
+  background-color: black;
+  color: white;
+  padding-top: 63px;
+  padding-left: 10px;
+}
+.f1st{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 50px;
+}
+.btn{
+  display: flex;
+  gap: 10px;
+  height: 50%;
+  padding-left: 50px;
+}
+.logo>img{
+  height: 60px;
+  width: 60px;
+}
+.head{
+  height: 50%;
+  color: white;
+  padding-top: 30px;
+  padding-left: 50px;
+  font-size: 30px;
+}
+.first-btn{
+  height: 50px;
+  width: 250px;
+  background-color: rgb(215, 72, 72);
+  color: white;
+  border-radius: 4px;
+   padding-top: 16px;
+   padding-left: 20px;
+   font-size: 13px;
+   font-weight: bold;
+}
+.second-btn{
+  height: 50px;
+  width: 150px;
+  background-color: black;
+  color: white;
+  border-radius: 4px;
+  text-align: center;
+  padding-top: 15px;
+  font-weight: bold;
+  font-size: 12px;
+}

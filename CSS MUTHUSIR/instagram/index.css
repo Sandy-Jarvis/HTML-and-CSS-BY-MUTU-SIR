@@ -1,0 +1,87 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.main{
+  width: 100%;
+  height: 80vh;
+  background-color: black;
+  display: flex;
+  padding-top: 74px;
+  color: white;
+}
+.left{
+  width: 60%;
+  background-color: black;
+}
+.left>img{
+  height: 400px;
+  width: 450px;
+  margin-left: 25%;
+}
+.right{
+  width: 40%;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-left: 40px;
+}
+.logo>img{
+  height: 50px;
+  width: 50px;
+  /* margin-left: 40%; */
+}
+ul{
+  display: flex;
+  justify-content: space-evenly;
+  list-style: none;
+  padding-top: 40px;
+}
+.lines{
+  display: flex;
+  flex-direction: row;
+}
+.hr1{
+  border-bottom: 1px solid white;
+  
+}
+.hr2{
+  border-bottom: 1px solid white;
+}
+.div1{
+  height: 30px;
+  width: 200px;
+  background-color: white;
+  border-radius: 4px;
+  color: black;
+}
+.div2{
+  height: 30px;
+  width: 200px;
+  background-color: white;
+  border-radius: 4px;
+  color: black;
+}
+.input{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.login{
+  text-align: center;
+  background-color: #4a5df9;
+  height: 30px;
+  width: 200px;
+  border-radius: 4px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  padding-top: 6px;
+}
+footer{
+  background-color: black;
+  color: white;
+  height: 130px;
+}

@@ -1,0 +1,28 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.item-list{
+ height: 100%;
+ width: 20%;
+}
+.left{
+  display: flex;
+  flex-direction: column;
+  width: 20%;
+  justify-content: space-between;
+}
+.item-container{
+  width: 80%;
+  height: 100%;
+}
+.left > .one{
+  text-decoration: none;
+  color: black;
+}
+.right{
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+}

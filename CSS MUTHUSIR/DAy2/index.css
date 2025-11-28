@@ -1,0 +1,32 @@
+.container h1{
+  color: yellowgreen;
+  background-color: aqua;
+}
+h1 ~ .para{
+    color: violet;
+}
+form > input[required]{
+    background-color: tomato;
+}
+body h1{
+  color: teal;
+}
+.kl::first-letter{
+  color: rgb(7, 29, 47);
+}
+.kl::first-line{
+  color: tomato;
+}
+.kl::before{
+  content: "hello";
+}
+.kl::after{
+  content: "Byeeee";
+}
+.cl::selection{
+  background-color: violet;
+  color: sienna;
+}
+ul > li::marker{
+  color: seagreen;
+}

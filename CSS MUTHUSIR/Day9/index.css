@@ -1,0 +1,39 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.container{
+  height: 150px;
+  width: 150px;
+  bottom: 1px solid black;
+  transition: 1s;
+}
+.container:hover{
+  background: #e50303;
+  transform:translateX(300px);
+  transform:translateY(-300px);
+  transform:translate(300px,-300px);
+
+  transform: rotateX(360deg);
+  transform: rotateY(360deg);
+  transform: rotateZ(360deg);
+  transform: rotate(-360deg);
+  
+  transform: scaleX(1.5);
+  transform: scaleY(2);
+  transform: scale(2);
+  transform: scale(1.5,2);
+  
+  transform: skewX(10deg);
+  transform: skewY(-90deg);
+  transform: skew(30,80);
+
+
+}

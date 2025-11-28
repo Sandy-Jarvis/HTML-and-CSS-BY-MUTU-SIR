@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Registration Form</h1>
+  <form action="">
+    <label for="firstname">First Name:</label>
+    <input type="text" name="firstname" id="firstname" placeholder="Enter First Name"required><br><br><br>
+
+    <label for="lastname">Last Name:</label>
+    <input type="text" name="lastname" id="lastname" placeholder="Enter Last Name" required><br><br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" name="email" id="email" placeholder="Enter Email Address"required><br><br><br>
+
+    <label for="password">Password:</label>
+    <input type="password" name="password" id="password" required><br><br>
+
+    <label for="gender">Gender:</label>
+
+    <label for="male">Male</label>
+    <input type="radio" name="gender" id="male" value="male">
+
+    <label for="female">Female</label>
+    <input type="radio" name="gender" id="female" value="female">
+
+    <label for="gender">Other</label>
+    <input type="radio" name="gender" id="other" value="other"><br><br>
+
+    <label for="age">Age:</label>
+    <input list="age1" id="age">
+    <datalist id="age1">
+      <option value="18-40">18-40</option>
+      <option value="41-60">41-60</option>
+      <option value="61-80">61-80</option>
+      <option value="81-100">81-100</option>
+    </datalist><br><br><br>
+
+    <label for="preferences">Preferences:</label>
+
+    <label for="Acrylic">Acrylic Painting</label>
+    <input type="checkbox" name="paint" id="Acrylic">
+
+    <label for="Oil">Oil Painting</label>
+    <input type="checkbox" name="paint" id="Oil">
+
+    <label for="Water">Water Color Painting</label>
+    <input type="checkbox" name="paint" id="Water"> <br><br>
+
+    <label for="occupation">Occupation</label>
+    <select name="occupation" id="occupation">
+      <option value="Student" selected>Student</option>
+      <option value="Thief">Thief</option>
+      <option value="Begger">Begger</option>
+      <option value="Barber">Barber</option>
+      <option value="Hunter">Hunter</option>
+    </select><br><br>
+
+    <label for="bio">Bio:</label>
+    <textarea name="bio" id="bio" placeholder="share few lines about yourself" rows="5" cols="20" style="resize: none;"></textarea><br><br>
+
+    <button type="reset">RESET</button>
+    <button type="submit">SUBMIT</button>
+    <br>
+    <br>
+    <br><br>
+  </form>
+</body>
+</html>

@@ -1,0 +1,43 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.container{
+  height: 150px;
+  width: 150px;
+  bottom: 1px solid black;
+  /* animation-name: box; */
+  animation: box 5s linear alternate infinite 2s;
+  /* animation-duration: 5s;
+  animation-timing-function: linear;
+  animation-delay: 5s;
+  animation-direction: alternate;
+  animation-iteration-count: infinite; */
+}
+@keyframes box {
+  /* from{
+    transform: translate(0);
+  }
+  to{
+    transform: translate(300px,0px) rotate(3600deg) scale(0.8);
+    background: red;
+  } */
+   0%{
+    transform: translate(0);
+    background: blue;
+   }
+   50%{
+    transform: translate(200px,0px) rotate(3600deg) scale(0.8);
+    background-color: violet;
+   }
+   100%{
+    transform: translate(0px,200px) rotate(7200deg) scale(1.2);
+   }
+}

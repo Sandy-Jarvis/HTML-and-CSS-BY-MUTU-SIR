@@ -1,0 +1,17 @@
+table{
+  width: 100%;
+}
+table,td,tr,th{
+  border:  2px solid green;
+  border-collapse: collapse;
+  padding: 10px;
+  text-align: center;
+}
+th{
+  background-color: green;
+  color: white;
+}
+h1{
+  padding: 15px 340px;
+  margin: 15px 40px;
+}

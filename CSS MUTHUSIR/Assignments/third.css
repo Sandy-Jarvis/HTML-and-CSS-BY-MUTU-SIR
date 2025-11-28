@@ -1,0 +1,77 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: #23272FF2;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-optical-sizing: auto;
+}
+.firsthead{
+  margin: auto;
+  font-size: medium;
+  padding-left: 450px;
+  background: #374151;
+  font-weight: 500;
+  color: #EBECF0;
+  font-family: "Optimistic Text";
+  height: 30px;
+} 
+.input{
+  display: flex;
+}
+.main{
+  display: flex;
+  justify-content: center;
+  color: white;
+  align-items: center;
+  padding-top: 15px;
+}
+.content{
+  width: 40%;
+}
+ul{
+  display: flex;
+  justify-content: space-evenly;
+  list-style: none;
+}
+.got{
+  border: none;
+}
+.icons{
+  display: flex;
+  width: 15%;
+  justify-content: space-evenly;
+  list-style: none;
+  padding-left: 30px;
+}
+.logo{
+  width: 5%;
+  padding-left: 20px;
+  color: aqua;
+  font-size: large;
+}
+.version{
+  width: 5%;
+  padding-right: 20px;
+}
+.input{
+  width: 30%;
+}
+main{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 200px;
+}
+.BIG{
+  font-size: 150px;
+  color: aqua;
+}
+.React{
+  color: white;
+  font-size: 50px;
+}
+.line{
+  font-size: 30px;
+  color: white;
+}

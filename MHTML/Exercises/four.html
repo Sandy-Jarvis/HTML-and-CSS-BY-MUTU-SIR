@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Novell Service Login</h1>
+  <form action="">
+    <label for="useername">Username:</label>
+    <input type="text" name="useername" id="useername" required><br>
+
+    <label for="password">Password:<label>
+    <input type="password" name="password" id="password" required><br>
+
+    <label for="city">City Of Employment:</label>
+    <input type="text" name="city" id="city"><br>
+
+    <label for="server">Web Server:</label>
+    <input list="server1" id="server">
+    <datalist id="server1">
+      <option value="Chrome">Chrome</option>
+      <option value="Safari">Safari</option>
+      <option value="MS Office">MS Office</option>
+      <option value="FireFox">FireFox</option>
+    </datalist><br>
+
+    <label for="radio">Please Specify Your Role:</label><br>
+
+    <label for="admin">Admin</label>
+    <input type="radio" name="role" id="admin" value="admin"><br>
+
+     <label for="Engineer">Engineer</label>
+    <input type="radio" name="role" id="Engineer" value="Engineer"><br>
+
+     <label for="Manager">Manager</label>
+    <input type="radio" name="role" id="Manager" value="Manager"><br>
+
+     <label for="Guest">Guest</label>
+    <input type="radio" name="role" id="Guest" value="Guest"><br>
+
+      <label for="check">Single Sign-On to the following:</label><br>
+
+      <label for="Mail">Mail</label>
+      <input type="checkbox" name="value" id="Mail"><br>
+
+      <label for="payroll">Payroll</label>
+      <input type="checkbox" name="value" id="payroll" value="payroll"><br>
+    
+            <label for="self">Self-Service</label>
+      <input type="checkbox" name="value" id="self" value="self"><br>
+
+      <button type="submit">Login</button>
+      <button type="reset">Reset</button>
+
+  </form>
+</body>
+</html>

@@ -1,0 +1,52 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.main-container{
+  display: flex;
+  width: 100%;
+  height: 70px;
+  background-color:#0078ad;
+  align-items: center;
+  padding-left: 3%;
+  padding-right: 5%;
+
+}
+.logo>img{
+  height: 125px;
+  width: 160px;
+}
+.logo{
+  width: 35%;
+}
+.parent{
+  display: flex;
+  width: 45%;
+  align-items: center;
+  color: white;
+}
+.cart{
+  width: 10%;
+}
+.signin{
+  width: 10%;
+}
+.sign>input{
+  width: 30px;
+}
+.cart-container{
+  display: flex;
+  color: white;
+  align-items: center;
+}
+.profile-container{
+  display: flex;
+  align-items: center;
+  color: white;
+}
+.field>input{
+  width: 100%;
+  border-radius: 20px;
+  border: none;
+}

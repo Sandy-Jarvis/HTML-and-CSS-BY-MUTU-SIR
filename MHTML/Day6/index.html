@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <label for="gender">Select Gender</label>
+  <input type="radio" name="gender" id="male" value="male">
+  <label for="male">Male</label>
+  <input type="radio" name="gender" id="female" value="female">
+  <label for="female">Female</label>
+  <input type="radio" name="gender" id="other" value="other">
+  <label for="other">Other</label> <br>
+   <label for="skills">Skills</label>
+   <input type="checkbox" name="skill" id="java" value="java">
+   <label for="java">Java:</label>
+   <input type="checkbox" name="skill" id="css" value="css">
+   <label for="css">Css:</label>
+   <input type="checkbox" name="skill" id="HTML" value="HTML">
+   <label for="html">HTML:</label>
+   <input type="checkbox" name="skill" id="javascript" value="javascript">
+   <label for="javascript">Javascript:</label><br>
+   <select name="country" id="country">Select Country:
+      <optgroup label="first">
+               <option value="India">India</option>
+               <option value="Sri" selected>Sri</option>
+      </optgroup>
+      <optgroup label="Second">
+        <option value="USA">USA</option>
+      <option value="China">China</option>
+       <option value="Rus">Rus</option>
+      </optgroup>
+   </select>
+
+   <label for="browser">Select Browser:</label>
+   <input list="browserlist" id="browser">
+   <datalist id="browserlist">
+    <option value="chrome">chrome</option>
+    <option value="opera">opera</option>
+    <option value="ff">ff</option>
+    <option value="safari">safari</option>
+    <option value="mS">ms</option>
+   </datalist>
+
+</body>
+</html>

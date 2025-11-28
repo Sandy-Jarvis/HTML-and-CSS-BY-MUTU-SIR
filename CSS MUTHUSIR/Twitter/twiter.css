@@ -1,0 +1,125 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.main{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  /* align-items: center; */
+  font-family: "TwitterChirpExtendedHeavy", "Verdana", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.left{
+  width: 50%;
+  background: black;
+}
+.right{
+  background: black;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  gap: 30px;
+  color: white;
+  padding-top: 40px;
+}
+.left>.icon{
+  font-size: 380px;
+  padding-left: 100px;
+  padding-top: 200px;
+  color: white;
+}
+.heading{
+  font-size: 60px;
+}
+.sub{
+  font-size: 25px;
+}
+.side-container{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+}
+.div1{
+  height: 40px;
+  width: 300px;
+  background-color: white;
+  color: rgb(49, 48, 48);
+  font-size:12px;
+  border-radius: 30px;
+  align-items: center;
+  padding-left: 30px;
+}
+.div2{
+  height: 40px;
+  width: 300px;
+  background-color: white;
+  color: black;
+  font-size:16px;
+  border-radius: 30px;
+  align-items: center;
+  padding-left: 30px;
+}
+.fa-brands{
+  text-align: center;
+  font-size: 30px;
+}
+.div3{
+  border-bottom: 1px solid rgb(217, 211, 211);
+  margin-right: 300px;
+}
+.div4{
+  border-bottom: 1px solid rgb(217, 211, 211);
+  margin-right: 300px;
+}
+.account{
+  height: 40px;
+  width: 300px;
+  background-color: white;
+  color: black;
+  font-size:16px;
+  border-radius: 30px;
+  align-items: center;
+  padding-left: 30px;
+  text-align: center;
+  padding-top: 11px;
+}
+.sign-in{
+  height: 40px;
+  width: 300px;
+  background-color: black;
+  color: white;
+  font-size:16px;
+  border-radius: 30px;
+  align-items: center;
+  padding-left: 30px;
+  text-align: center;
+  padding-top: 11px;
+  border: 1px solid white;
+  padding-right: 20px;
+}
+.grok{
+  height: 40px;
+  width: 300px;
+  background-color: black;
+  color: white;
+  font-size:16px;
+  border-radius: 30px;
+  align-items: center;
+  padding-left: 30px;
+  text-align: center;
+  padding-top: 11px;
+  border: 1px solid white;
+  padding-right: 20px;
+}
+.side-container2{
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}
+.terms{
+  width: 50%;
+  font-size: 10px;
+}
